@@ -75,6 +75,8 @@ Lab Assignment #1A
 ## The board for the issues looks as below
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab1A/Documentation/17.JPG)
 
+## Below is the analytical graph
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab1A/Documentation/18.JPG)
 ***
 ***
 
