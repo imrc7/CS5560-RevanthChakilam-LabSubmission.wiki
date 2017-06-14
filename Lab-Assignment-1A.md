@@ -78,5 +78,6 @@ Lab Assignment #1A
 ## Below is the analytical graph
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab1A/Documentation/18.JPG)
 ***
+                                                        END
 ***
 
