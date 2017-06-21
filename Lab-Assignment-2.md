@@ -81,5 +81,5 @@ The following are the tasks:
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/ques_sys.JPG)
 
 ***
-                                                          END  
+                                                     END  
 ***
