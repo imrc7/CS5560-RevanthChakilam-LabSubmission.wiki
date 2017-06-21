@@ -46,6 +46,8 @@ The following are the tasks:
 
 ## c. Use 1 (c) diagram to guide the rest of the task.
 
+I have choosen a simple paragraph which will give the output as a sorted list with the same starting alaphabet. The output can be seen below
+
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2c.JPG)
 
 ### 3. Create a simple question answering system as an extension of the dataset and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
