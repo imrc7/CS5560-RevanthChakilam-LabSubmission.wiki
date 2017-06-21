@@ -38,15 +38,15 @@ The following are the tasks:
 
 ## a. Write a function F in Java using CoreNLP to extract Lemmatized Words
 
-https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2a.JPG
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2a.JPG)
 
 ## b. Call the function F from a Spark Transformation function
 
-https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2b.JPG
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2b.JPG)
 
 ## c. Use 1 (c) diagram to guide the rest of the task.
 
-https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2c.JPG
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2c.JPG)
 
 ### 3. Create a simple question answering system as an extension of the dataset and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
