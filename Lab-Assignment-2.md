@@ -64,7 +64,7 @@ The following are the tasks:
 ## Applying spark transformations and actions to get the output for each question provided for the system
 
 ### Question: "WHO" model question
-![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3e.JPG
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3e.JPG)
 
 ### Question: "WHERE" model question
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3f.JPG
