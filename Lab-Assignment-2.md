@@ -6,20 +6,47 @@ StudentID: 16241583
 ***
 Lab Assignment #2
 ***
-1. Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.
+### 1. Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.
 
-Input: 
-The dog saw John in the park.
-The little bear saw the fine fat trout in the rocky brook.
+### Input: 
+### The dog saw John in the park.
+### The little bear saw the fine fat trout in the rocky brook.
 
-Spark Tasks:
-a. Map vs FlatMap
-b. Map Reduce
-c. Group by Starting Letter (Draw diagram how the spark methods used changes the data similar word count diagram as shown below)
+## Spark Tasks:
+## a. Map vs FlatMap
 
-2. Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).
-a. Write a function F in Java using CoreNLP to extract Lemmatized Words 
-b. Call the function F from a Spark Transformation function
-c. Use 1 (c) diagram to guide the rest of the task.
+The Map shows the data in different tuples and flat map resolves entire bulk data in to single result.
 
-3. Create a simple question answering system as an extension of the dataset and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/1a.jpg)
+
+## b. Map Reduce
+
+The test input has been processed and the final result can be viewed after the reduce function.
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/1b.jpg)
+
+## c. Group by Starting Letter (Draw diagram how the spark methods used changes the data similar word count diagram as shown below)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/1c.jpg)
+
+### 2. Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).
+### a. Write a function F in Java using CoreNLP to extract Lemmatized Words 
+### b. Call the function F from a Spark Transformation function
+### c. Use 1 (c) diagram to guide the rest of the task.
+
+The following are the tasks:
+
+## a. Write a function F in Java using CoreNLP to extract Lemmatized Words
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2a.JPG
+
+## b. Call the function F from a Spark Transformation function
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2b.JPG
+
+## c. Use 1 (c) diagram to guide the rest of the task.
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/2c.JPG
+
+### 3. Create a simple question answering system as an extension of the dataset and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
+
