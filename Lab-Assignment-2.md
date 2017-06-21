@@ -50,3 +50,35 @@ The following are the tasks:
 
 ### 3. Create a simple question answering system as an extension of the dataset and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
+## NLP function and storing results in hashmap 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3a.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3b.JPG)
+
+## Detecting answer type and calling the nlp function in spark transformation function
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3c.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3d.JPG)
+
+## Applying spark transformations and actions to get the output for each question provided for the system
+
+### Question: "WHO" model question
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3e.JPG
+
+### Question: "WHERE" model question
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3f.JPG
+
+### Question: "WHAT" model question
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3g.JPG
+
+## Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process.
+
+Answering system: 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/ans_sys.JPG)
+
+Questioning system:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/ques_sys.JPG)
+
+***
+***
