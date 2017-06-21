@@ -67,10 +67,10 @@ The following are the tasks:
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3e.JPG)
 
 ### Question: "WHERE" model question
-![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3f.JPG
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3f.JPG)
 
 ### Question: "WHAT" model question
-![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3g.JPG
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab2/Documentation/3g.JPG)
 
 ## Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process.
 
