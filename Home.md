@@ -5,3 +5,5 @@ Lab 1A: https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/
 Lab 1B: https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/wiki/Lab-Assignment-1B
 
 Lab 2: https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/wiki/Lab-Assignment-2
+
+Lab 3: https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/wiki/Lab-Assignment-3
