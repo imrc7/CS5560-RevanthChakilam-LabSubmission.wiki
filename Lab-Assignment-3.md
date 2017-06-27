@@ -20,3 +20,42 @@ During the process of Information Retrieval, tf–idf  a short form for term fre
 
 The N-gram is a contiguous sequence of n items from a given sequence of text or speech. The items can be phonemes, syllables, letters, words or base pairs according to the application. The n-grams typically are collected from a text or speech corpus.
 ***
+
+### 1.In Class Question 
+
+### Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.
+### Input: 
+### Doc#1: The dog saw John in the park
+### Doc#2: The little bear saw the fine fat trout in the rocky brook.
+### Doc#3: The dog started chasing John.
+### Doc#4: The little bear caught a fish in the rocky brook.
+### Tasks:
+### a.Find out the top TF-IDF words for the above input.
+### b.Find out the top TF-IDF words for the lemmatized input
+### c.Find out the top TF-IDF words for the n-gram based input.
+### Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
+
+## Solution: 
+
+The top TF-IDF words for the above input
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/1a.JPG)
+
+The top TF-IDF words for the lemmatized input
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/1b.JPG)
+
+The top TF-IDF words for the n-gram based input
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/1c.JPG)
+
+Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
+
+### 2.In Class Question
+### Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
+### a.Try without NLP
+### b.Try with Lemmatization
+### c.Try with NGrams
+### Compare the results from (a) , (b) and (c)
+
+## Solution:
