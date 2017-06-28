@@ -85,5 +85,38 @@ Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2cop.JPG)
 
+### 3.Take home Question
+### Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
+### a.Use the Question Type(https://en.wikipedia.org/wiki/Interrogative_word).
+### Suggestions are When, Who, What. Also try your questions with Google Search engine (https://google.com) or the Yahoo AnswerDemo (https://answers.yahoo.com/). See additional details based Tutorial 3 PPT
+### b.Q&A System
 
+## Solution:
 
+Question and Answer 1:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/3q1.JPG)
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/3q1a.JPG
+
+Question and Answer 2:
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/3q2.JPG
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/3q2a.JPG
+
+Question and Answer 3:
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/3q3.JPG
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/3q3a.JPG
+
+Question and Answer 4:
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/3q4.JPG
+
+https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/3q4a.JPG
+
+***
+                                                           END
+***
