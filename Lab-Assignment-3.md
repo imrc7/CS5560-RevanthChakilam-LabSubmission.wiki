@@ -47,7 +47,7 @@ The top TF-IDF words for the lemmatized input
 
 The top TF-IDF words for the n-gram based input
 
-![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/1c.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/1d.JPG)
 
 Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
