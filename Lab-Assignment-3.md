@@ -58,30 +58,30 @@ Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
 ### a.Try without NLP
 
-Code Snippet:
+## Code Snippet:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2a%20code.JPG)
 
-Output:
+## Output:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2aop.JPG)
 
 ### b.Try with Lemmatization
 
-Code Snippet:
+## Code Snippet:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2b%20code.JPG)
 
-Output:
+## Output:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2bop.JPG)
 ### c.Try with NGrams
 
-Code Snippet:
+## Code Snippet:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2c%20code.JPG)
 
-Output:
+## Output:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2cop.JPG)
 
