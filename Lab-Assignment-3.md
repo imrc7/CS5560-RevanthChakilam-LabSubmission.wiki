@@ -53,11 +53,18 @@ Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
 ### 2.In Class Question
 ### Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
+
+## Solution:
+
 ### a.Try without NLP
 
 Code Snippet:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2a%20code.JPG)
+
+Output:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2aop.JPG)
 
 ### b.Try with Lemmatization
 
@@ -65,12 +72,18 @@ Code Snippet:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2b%20code.JPG)
 
+Output:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2bop.JPG)
 ### c.Try with NGrams
 
 Code Snippet:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2c%20code.JPG)
 
-### Compare the results from (a) , (b) and (c)
+Output:
 
-## Solution:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab3/Documentation/2cop.JPG)
+
+
+
