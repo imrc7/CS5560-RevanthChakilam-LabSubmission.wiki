@@ -21,14 +21,14 @@ In natural language processing, latent Dirichlet allocation (LDA) is a generativ
 ConceptNet is a semantic network containing lots of things computers should know about the world, especially when understanding text written by people. It is built from nodes representing words or short phrases of natural language, and labeled relationships between them. (We call the nodes "concepts" for tradition, but they'd be better known as "terms".) These are the kinds of relationships computers need to know to search for information better, answer questions, and understand people's goals.
 ***
 
-1.In Class Question 
-Write a simple spark program to read a dataset and do the following tasks
-a. Extract Triplets using OpenIE
-b. Extract Semantic Meaning using ConceptNet
-c. Extract Synonyms using WordNet
-d. Group the Data into LDA in below given pipeline and compare results
-i.Data=>LDA
-ii.Data=> NLP =>LDA
-iii.Data=>NLP=>StopWord=>LDA
-iv.Data=>NLP=>StopWord=>TFIDF=>LDA
-Report your insights on each of the task.
+## 1.In Class Question 
+### Write a simple spark program to read a dataset and do the following tasks
+### a. Extract Triplets using OpenIE
+### b. Extract Semantic Meaning using ConceptNet
+### c. Extract Synonyms using WordNet
+### d. Group the Data into LDA in below given pipeline and compare results
+### i.Data=>LDA
+### ii.Data=> NLP =>LDA
+### iii.Data=>NLP=>StopWord=>LDA
+### iv.Data=>NLP=>StopWord=>TFIDF=>LDA
+### Report your insights on each of the task.
