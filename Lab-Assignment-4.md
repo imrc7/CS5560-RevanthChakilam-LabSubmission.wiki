@@ -33,12 +33,132 @@ Code Snippet:
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1acode2.JPG)
 
+Output Snippet:
 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1aresult.JPG)
 ### b. Extract Semantic Meaning using ConceptNet
+
+Code Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1bcode1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1bcode2.JPG)
+
+Output Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1bresult1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1bresult2.JPG)
+
 ### c. Extract Synonyms using WordNet
+
+Code Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1ccode1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1ccode2.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1ccode3.JPG)
+
+Output Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1cresult.JPG)
+
 ### d. Group the Data into LDA in below given pipeline and compare results
+
+Code Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1dcode.JPG)
+
 ### i.Data=>LDA
+
+Code Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1dcodea.JPG)
+
+Output Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1dresulta.JPG)
+
+
 ### ii.Data=> NLP =>LDA
+
+Code Snippet:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1dcodeb.JPG)
+
+Output Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1dresultb.JPG)
+
 ### iii.Data=>NLP=>StopWord=>LDA
+
+Output Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1dresultc.JPG
+
 ### iv.Data=>NLP=>StopWord=>TFIDF=>LDA
-### Report your insights on each of the task.
+
+Code Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1dcoded.JPG)
+
+Output Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1dresultd.JPG)
+
+***
+
+## 2.Take home Question
+
+### Create a simple question answering system as an extension of the dataset and tasks done in (1).
+### Continuation from Tutorial 3.
+
+### a.Use OpenIE for triplet extraction 
+### b.Use ConceptNet to enhance the semantic meaning ofentities
+### c.Use WordNet and LDA to enhance the answers and reformulate or group questions
+
+Used OpenIE , ConceptNet , WordNet , LDA appraoches for creating a simple question answering system
+
+Code:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/2code1.JPG)
+
+Contd:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/2code2.JPG)
+
+Q/A system:
+
+> Question : How type
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q.JPG)
+
+> Answer : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/qa.JPG)
+
+> Question :
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q1.JPG)
+
+> Answer : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q1a.JPG)
+
+> Question : Who type
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q2.JPG)
+
+> Answer : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q2a.JPG)
+
+> Question : What type
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q3.JPG)
+
+> Answer : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q3a.JPG)
+***
+***
