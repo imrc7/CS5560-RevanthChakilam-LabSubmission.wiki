@@ -24,6 +24,16 @@ ConceptNet is a semantic network containing lots of things computers should know
 ## 1.In Class Question 
 ### Write a simple spark program to read a dataset and do the following tasks
 ### a. Extract Triplets using OpenIE
+
+Code Snippet: 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1acode.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1acode1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/1acode2.JPG)
+
+
 ### b. Extract Semantic Meaning using ConceptNet
 ### c. Extract Synonyms using WordNet
 ### d. Group the Data into LDA in below given pipeline and compare results
