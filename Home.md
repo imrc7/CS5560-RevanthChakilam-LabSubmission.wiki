@@ -9,3 +9,5 @@ Lab 2: https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/w
 Lab 3: https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/wiki/Lab-Assignment-3
 
 Lab 4: https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/wiki/Lab-Assignment-4
+
+Lab 5: https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/wiki/Lab-Assignment-5
