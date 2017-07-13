@@ -76,7 +76,56 @@ k-means clustering is a method of vector quantification, originally from signal 
 
 ## Solution: 
 
+### a) Own Dataset:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/1a.JPG)
 
+### b) Conduct  and compare K-Means vs LDA
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/1b1.JPG)
+
+### Code:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/1b2.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/1b3.JPG)
+### LDA:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/1b4.JPG)
+
+### c) Conduct and compare Different Feature Vectors
+
+### FV1: Data => NLP => TF==> Feature Vector 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/1c1.JPG)
+
+### FV2: Data => NLP => TFIDF => Feature Vector 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/1c2.JPG)
+
+### FV3: Data => TFIDF  => Feature Vector
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/1c3.JPG)
+
+### d) Conduct and compare the followingClassification Algorithms using different feature vectors (FV1, FV2, FV3)
+
+### Random Forest:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/RF1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/RF2.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/RF3.JPG)
+
+### Naïve Bayes:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/NB1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/NB2.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/NB3.JPG) 
+
+### Decision Tree:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/DT1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/DT2.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/DT3.JPG)
 ***
 
 ## 2.Take home Question
@@ -147,3 +196,90 @@ k-means clustering is a method of vector quantification, originally from signal 
 
 ### 3)FV3: Data => TFIDF => Feature Vector
 
+## Solution:
+
+### b) Report on the results on clustering your questions/answers datasets:  K-Means vs LDA
+
+### K-means:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2b1.JPG)
+
+### LDA
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2b2.JPG)
+
+### c) Report on the results on the different Feature Vectors used in classification on your questions/answers data sets
+
+### FV1: Data => NLP => TF==> Feature Vector 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2c1.JPG)
+### FV2: Data => NLP => TFIDF => Feature Vector 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2c2.JPG)
+
+### FV3: Data => TFIDF  => Feature Vector
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2c3.JPG)
+
+### d) Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)
+
+### Random Forest: 
+### FV1
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d1a.JPG)
+### FV2
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d1b.JPG)
+### FV3 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d1c.JPG)
+
+### Naïve Bayes 
+
+### FV1
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d2a.JPG)
+### FV2
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d2b.JPG)
+### FV3
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d2c.JPG)
+
+### Decision Tree
+
+### FV1
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d3a.JPG)
+
+### FV2
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d3b.JPG)
+
+### FV3
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d3c.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d3d.JPG)
+
+## Question Answering system should be able to enrich the questions and answers based Machine Learning approaches (classification of questions and answers). Use the diagram to guide you.\
+
+### > Question : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q.JPG)
+
+### > Answer : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/qa.JPG)
+
+### > Question :
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q1.JPG)
+
+### > Answer : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q1a.JPG)
+
+### > Question : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q2.JPG)
+
+### > Answer : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q2a.JPG)
+
+### > Question :
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q3.JPG)
+
+### > Answer : 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab4/Documentation/q3a.JPG)
+***
+***
