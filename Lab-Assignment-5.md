@@ -243,9 +243,9 @@ k-means clustering is a method of vector quantification, originally from signal 
 
 ### FV2
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d3b.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d3c.JPG)
 
 ### FV3
-![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d3c.JPG)
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab5/Documentation/2d3d.JPG)
 
 ## Question Answering system should be able to enrich the questions and answers based Machine Learning approaches (classification of questions and answers). Use the diagram to guide you.\
