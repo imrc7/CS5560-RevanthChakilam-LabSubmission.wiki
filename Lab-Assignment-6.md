@@ -17,11 +17,35 @@
 
 ### 1. Complete the family Ontology as explained in tutorial in the following manner.
 ### i.Create Equivalent Classes for all possible classes
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1i.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1ia.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1ib.JPG)
+
 ### ii.Add additional details to the object properties which don’t have domain or range specified
-### iii.Under the Ethnicity Class, create at least 3 subclasses and 2 object properties
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1ii.JPG)
+
+### iii.Under the Ethnicity Class, create at least 3 sub classes and 2 object properties
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1iiia.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1iiib.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1iiic.JPG)
+
+
 ### iv.Add 5 individuals to the Ontology
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1iv.JPG)
 ### v.Perform SPARQL queries based on your new object properties
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1va.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1vb.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1vc.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1vd.JPG)
+
 ### Visualize ontologies and report them from (i),(ii),(iii)and(iv)questions
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/1ontology.JPG)
 ***
 ### 2.
 ### i.Design your own ontology (classes, hierarchy, object and data properties) based one of categories from
