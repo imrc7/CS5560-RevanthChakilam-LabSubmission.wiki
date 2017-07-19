@@ -22,7 +22,7 @@
 ### iv.Add 5 individuals to the Ontology
 ### v.Perform SPARQL queries based on your new object properties
 ### Visualize ontologies and report them from (i),(ii),(iii)and(iv)questions
-
+***
 ### 2.
 ### i.Design your own ontology (classes, hierarchy, object and data properties) based one of categories from
 ### a.Your own data
