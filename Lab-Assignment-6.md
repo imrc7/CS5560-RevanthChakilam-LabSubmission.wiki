@@ -51,13 +51,51 @@
 ### i.Design your own ontology (classes, hierarchy, object and data properties) based one of categories from
 ### a.Your own data
 ### b.Yahoo! Answer data
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2ia.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2ib.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2ic.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2id.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2ie.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2if.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2ig.JPG)
+
 ### ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2iia.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2iib.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2iic.JPG)
+
 ### iii.Formulate 5 valid and informative queries and execute them. 
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q1.JPG)
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q1A.JPG)
 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q2.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q2A.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q3.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q3A.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q4.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q4A.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q5.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q5A.JPG)
+
 ### Report the results Visualize ontologies and report them from (i) and (ii) questions
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2ontology.JPG)
+
+***
 ***
 
 
