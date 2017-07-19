@@ -29,6 +29,11 @@
 ### b.Yahoo! Answer data
 ### ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
 ### iii.Formulate 5 valid and informative queries and execute them. 
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q1.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab6/Documentation/2q1A.JPG)
+
 ### Report the results Visualize ontologies and report them from (i) and (ii) questions
 ***
+
 
