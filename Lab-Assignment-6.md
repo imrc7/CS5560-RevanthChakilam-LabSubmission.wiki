@@ -1,20 +1,20 @@
-Name: Revanth Chakilam
-***
-ClassID: 02
-***
-StudentID: 16241583    
-***
-Lab Assignment #6
-***
-Ontology: 
+### Name: Revanth Chakilam
+### ***
+### ClassID: 02
+### ***
+### StudentID: 16241583    
+### ***
+### Lab Assignment #6
+### ***
+### Ontology: 
 
-Ontology is the philosophical study of the nature of being, becoming, existence and/or reality, as well as the basic categories of being and their relations.[1] Traditionally listed as a part of the major branch of philosophy known as metaphysics, ontology often deals with questions concerning what entities exist or may be said to exist and how such entities may be grouped, related within a hierarchy, and subdivided according to similarities and differences. Although ontology as a philosophical enterprise is highly hypothetical, it also has practical application in information science and technology, such as ontology engineering.
-***
-RDF Schema:
+### Ontology is the philosophical study of the nature of being, becoming, existence and/or reality, as well as the basic categories of being and their relations.[1] Traditionally listed as a part of the major branch of philosophy known as metaphysics, ontology often deals with questions concerning what entities exist or may be said to exist and how such entities may be grouped, related within a hierarchy, and subdivided according to similarities and differences. Although ontology as a philosophical enterprise is highly hypothetical, it also has practical application in information science and technology, such as ontology engineering.
+### ***
+### RDF Schema:
 
-RDF Schema (Resource Description Framework Schema, variously abbreviated as RDFS, RDF(S), RDF-S, or RDF/S) is a set of classes with certain properties using the RDF extensible knowledge representation data model, providing basic elements for the description of ontologies, otherwise called RDF vocabularies, intended to structure RDF resources. These resources can be saved in a triples store to reach them with the query language SPARQL.
+### RDF Schema (Resource Description Framework Schema, variously abbreviated as RDFS, RDF(S), RDF-S, or RDF/S) is a set of classes with certain properties using the RDF extensible knowledge representation data model, providing basic elements for the description of ontologies, otherwise called RDF vocabularies, intended to structure RDF resources. These resources can be saved in a triples store to reach them with the query language SPARQL.
 
-The first version[1][2] was published by the World-Wide Web Consortium (W3C) in April 1998, and the final[3] W3C recommendation was released in February 2004. Many RDFS components are included in the more expressive Web Ontology Language (OWL).
+### The first version[1][2] was published by the World-Wide Web Consortium (W3C) in April 1998, and the final[3] W3C recommendation was released in February 2004. Many RDFS components are included in the more expressive Web Ontology Language (OWL).
 ***
 
 ### 1. Complete the family Ontology as explained in tutorial in the following manner.
