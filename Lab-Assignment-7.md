@@ -79,9 +79,7 @@ DataProperties:
 
 ### c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test data contains 1,874 questions that are unlabeled).
 
-### ii.Automatically create a set of individuals and triplets from your dataset based on classes
-
-### and properties in your ontology
+### ii.Automatically create a set of individuals and triplets from your dataset based on classes and properties in your ontology
 
 ### iii.Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results
 
@@ -89,5 +87,54 @@ DataProperties:
 
 ### Visualize ontologies and report your results and observations on (i), (ii), (iii), (iv) questions
 
+### Classes:
 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/classes.JPG)
 
+### Individuals:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/Individuals.JPG)
+
+### Object Properties:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/objprop.JPG)
+
+### Data Properties:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/dataprop.JPG)
+
+### Predicates:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/predicates_a.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/predicates_b.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/predicates_c.JPG)
+
+### Triplets:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/triplets_a.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/triplets_b.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/triplets_c.JPG)
+
+### Code Snippet:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/code1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/code2.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/code3.JPG)
+
+### Ontology Generation:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/ont1.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/ont2.JPG)
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/ont3.JPG)
+
+### Visualization: Web OWL
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/owl1.JPG)
