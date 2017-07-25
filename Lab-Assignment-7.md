@@ -22,16 +22,46 @@
 
 ### i.Create a class hierarchy (classes) for a given domain (e.g., Food, Family) containing atleast 5 classes
 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1i.JPG)
+
 ### ii.Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties)
+
+Objectproperties:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1iia.JPG)
+
+DataProperties:
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1iib.JPG)
 
 ### iii.Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances)
 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1iii.JPG)
+
 ### iv.Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program.
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1iva.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1ivb.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1ivc.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1ivd.JPG)
 
 ### v.Design at least 5 questions and execute the DL queries with your new knowledge graph
 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1va.JPG)
+
+### DL Queries:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vb.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vc.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vd.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1ve.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vf.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vg.JPG)
+
 ### vi.Visualize ontologies and report about your results/observations from the steps 1-5
 
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1via.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1via.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1via.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1via.JPG)
 ***
 
 ### 2.Take Home Question
