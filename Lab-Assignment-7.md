@@ -59,9 +59,14 @@ DataProperties:
 ### vi.Visualize ontologies and report about your results/observations from the steps 1-5
 
 ![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1via.JPG)
-![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1via.JPG)
-![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1via.JPG)
-![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1via.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vib.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vic.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vid.JPG)
+
+### Ontology Visualization:
+
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vie.JPG)
+![](https://github.com/revanthchakilam/CS5560-RevanthChakilam-LabSubmission/blob/master/Lab7/Documentation/1vif.JPG)
 ***
 
 ### 2.Take Home Question
